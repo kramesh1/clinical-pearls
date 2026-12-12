@@ -1,6 +1,6 @@
 # Clinical Pearls
 
-A teaching library for rounds. Each case poses one clinical decision, gives learners a moment to answer, then reveals a short teaching point, the evidence behind it, and how to apply it.
+A teaching library for rounds. Each case poses one clinical decision, gives learners a moment to answer, then reveals a short teaching point, the evidence behind it, and how to apply it. [Open the case library](https://kramesh1.github.io/clinical-pearls/).
 
 ## Preview
 
@@ -25,6 +25,6 @@ Run `python3 scripts/build.py --check` to validate all topics. The checks cover 
 
 ## Set up GitHub Pages
 
-Host this directory as the root of the `clinical-pearls` repository. In **Settings → Pages → Build and deployment**, select **GitHub Actions**. Run **Clinical Pearls** from the Actions tab for the first deployment. After that, pull requests build previews for validation and merges to `main` deploy eligible pages. [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+This repository uses **GitHub Actions** under **Settings → Pages → Build and deployment**. When setting up a copy, select that source and run **Clinical Pearls** from the Actions tab for its first deployment. Pull requests validate and build the lesson pages. Merges to `main` deploy eligible pages. [GitHub Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 The workflow uploads only generated files. Repository visibility governs who can read the source files, including drafts and evidence records. The site uses relative URLs, so it works under the GitHub project path `/clinical-pearls/`.
