@@ -1,0 +1,49 @@
+status = "published"
+title = "Extended apixaban in active cancer"
+specialty = "Hematology"
+tags = ["API-CAT", "anticoagulation", "oncology", "VTE", "DVT", "PE", "dose reduction"]
+minutes = 4
+evidence_checked = 2026-12-12
+goal = "Choose an extended-phase dose for a patient with cancer-associated venous thromboembolism (VTE)."
+case = "A patient receiving treatment for metastatic breast cancer has taken apixaban for eight months after a pulmonary embolism. They have had no recurrent clot or major bleeding, and you plan to continue anticoagulation."
+question = "Which apixaban dose would you offer now?"
+answer = "Consider apixaban 2.5 mg twice daily for an eligible adult with active cancer who has completed at least six months of anticoagulation for proximal DVT or pulmonary embolism and still needs extended treatment. [@api-cat] [@eliquis]"
+application = "If apixaban remains appropriate for this patient, offer 2.5 mg twice daily. Reassess cancer activity, recurrence and bleeding risk, drug interactions, and patient preferences as you decide whether to continue anticoagulation. [@api-cat] [@eliquis] [@ash]"
+variation_question = "What if the patient developed a new clot while taking the therapeutic dose?"
+variation_answer = "Reassess the recurrence and its treatment before changing the dose. API-CAT excluded patients with recurrent VTE during therapeutic anticoagulation. [@api-cat-design]"
+
+[[evidence]]
+heading = "What API-CAT tested"
+body = "The trial randomized 1,766 adults with active cancer and prior proximal DVT or pulmonary embolism to two extended apixaban doses for 12 months. The reduced dose met the prespecified noninferiority criterion for recurrent VTE and led to about 3 to 4 fewer events per 100 patients on the combined clinically relevant bleeding endpoint. [@api-cat]"
+
+[evidence.table]
+caption = "12-month cumulative incidence [@api-cat]"
+columns = ["Outcome", "2.5 mg twice daily", "5 mg twice daily"]
+rows = [
+  ["Recurrent VTE", "2.1%", "2.8%"],
+  ["Major or clinically relevant nonmajor bleeding [@api-cat-design]", "12.1%", "15.6%"],
+]
+
+[[sources]]
+id = "api-cat"
+short = "API-CAT"
+label = "Mahé et al. API-CAT. New England Journal of Medicine, 2025."
+url = "https://doi.org/10.1056/NEJMoa2416112"
+
+[[sources]]
+id = "eliquis"
+short = "U.S. label"
+label = "Eliquis U.S. prescribing information, adult dosing and drug interactions."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9481622-7cc6-418a-acb6-c5450daae9b0"
+
+[[sources]]
+id = "ash"
+short = "ASH guideline"
+label = "Lyman et al. ASH cancer-associated VTE guideline, recommendations 32–34."
+url = "https://doi.org/10.1182/bloodadvances.2020003442"
+
+[[sources]]
+id = "api-cat-design"
+short = "API-CAT protocol"
+label = "Mahé et al. API-CAT study design, eligibility and endpoints."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9113855/"

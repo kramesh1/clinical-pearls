@@ -1,0 +1,26 @@
+name: Clinical pearl request
+description: Propose a new case or an evidence refresh.
+title: "Pearl: "
+body:
+  - type: input
+    id: decision
+    attributes:
+      label: Clinical decision
+      placeholder: When can we lower the dose of an anticoagulant?
+    validations:
+      required: true
+  - type: input
+    id: learners
+    attributes:
+      label: Learners
+      placeholder: Internal medicine residents on rounds
+  - type: textarea
+    id: case
+    attributes:
+      label: Fictional case and teaching goal
+      description: Include the details that change the decision. Leave patient information and private source material out of the issue.
+  - type: textarea
+    id: leads
+    attributes:
+      label: Evidence leads or refresh trigger
+      description: Share public references, an existing pearl URL, or a question for the evidence review.

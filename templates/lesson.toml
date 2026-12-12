@@ -1,0 +1,33 @@
+# Plain text. Use [@source-id] beside a claim to create a named citation link.
+# Published slugs come from the topic directory name.
+status = "draft" # draft or published
+title = "TODO"
+specialty = "TODO"
+tags = ["TODO"]
+minutes = 4
+evidence_checked = 2000-01-01
+goal = "TODO"
+case = "TODO"
+question = "TODO"
+answer = "TODO [@main-source]"
+application = "TODO [@main-source]"
+
+# Optional. Include both fields or omit them together.
+variation_question = "TODO"
+variation_answer = "TODO [@main-source]"
+
+[[evidence]]
+heading = "TODO"
+body = "TODO [@main-source]"
+
+# Optional comparison table. The caption supplies a citation for the table.
+# [evidence.table]
+# caption = "12-month cumulative incidence [@main-source]"
+# columns = ["Outcome", "Group A", "Group B"]
+# rows = [["Outcome name", "0%", "0%"]]
+
+[[sources]]
+id = "main-source"
+short = "TODO"
+label = "TODO"
+url = "https://pubmed.ncbi.nlm.nih.gov/"
