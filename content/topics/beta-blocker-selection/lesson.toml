@@ -1,0 +1,90 @@
+status = "published"
+title = "Choosing a beta blocker for stable HFrEF"
+specialty = "Cardiology"
+tags = ["beta blockers","HFrEF","COPD","metoprolol","bisoprolol","carvedilol","esmolol","landiolol","beta-1","beta-2"]
+minutes = 4
+evidence_checked = 2026-12-12
+goal = "Choose an oral HFrEF beta blocker when receptor selectivity and once-daily dosing matter."
+case = "An adult with ejection fraction 30% is stable and euvolemic after a heart failure admission. They have mild COPD and prefer once-daily medications."
+question = "Which heart-failure beta blocker would you consider, and why does the formulation matter?"
+answer = "Metoprolol succinate extended release is a reasonable option. It has HFrEF outcomes evidence, β₁ preference, and once-daily dosing. Bisoprolol is another β₁-preferring option. Carvedilol also has HFrEF outcomes evidence and blocks both β₁ and β₂ receptors. [@hf] [@merit] [@baker] [@toprol] [@coreg]"
+application = "Confirm that the patient is stable before initiation. If choosing metoprolol, prescribe the sustained-release succinate formulation used in HFrEF guidance. β₁ preference is relative and can diminish at higher metoprolol concentrations. Reassess heart rate, blood pressure, and airway symptoms as you titrate. [@hf] [@toprol]"
+variation_question = "What changes when a monitored inpatient needs a rapidly titratable IV beta blocker for short-term rate control?"
+variation_answer = "If a short-acting β₁ blocker is appropriate for the rhythm and hemodynamics, esmolol and landiolol are options. The U.S. labels give elimination half-lives of about nine minutes for esmolol and about four minutes for landiolol. [@esmolol] [@landiolol]"
+
+[[evidence]]
+heading = "Three agents with HFrEF outcomes evidence"
+body = "Each mortality result comes from a separate placebo-controlled trial with its own population and follow-up. All three agents appear in the HFrEF guideline. [@hf] [@cibis] [@merit] [@copernicus]"
+
+[evidence.table]
+caption = "Deaths in the original HFrEF trials [@cibis] [@merit] [@copernicus]"
+columns = ["Agent","Trial","All-cause deaths"]
+rows = [
+  ["Bisoprolol","CIBIS-II [@cibis]","156/1,327 vs 228/1,320 over mean 1.3 years"],
+  ["Metoprolol succinate ER","MERIT-HF [@merit]","145/1,990 vs 217/2,001 over mean 1 year"],
+  ["Carvedilol","COPERNICUS [@copernicus]","130/1,156 vs 190/1,133 over mean 10.4 months"],
+]
+
+[[evidence]]
+heading = "Why selectivity and formulation matter"
+body = "β₁ stimulation increases heart rate and AV nodal conduction. β₂ stimulation promotes bronchodilation. A receptor-binding experiment found β₁ preference for metoprolol and bisoprolol, and did not find β₁ preference for carvedilol. Binding measurements cannot quantify a patient's risk of bronchospasm. Metoprolol succinate ER provides once-daily coverage through its release profile. The label reports a plasma half-life of about three to seven hours. [@baker] [@toprol] [@albuterol]"
+
+[[sources]]
+id = "hf"
+short = "AHA/ACC/HFSA guideline"
+label = "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure."
+url = "https://doi.org/10.1016/j.jacc.2021.12.012"
+
+[[sources]]
+id = "cibis"
+short = "CIBIS-II"
+label = "CIBIS-II investigators. Lancet, 1999."
+url = "https://pubmed.ncbi.nlm.nih.gov/10023943/"
+
+[[sources]]
+id = "merit"
+short = "MERIT-HF"
+label = "MERIT-HF investigators. Lancet, 1999."
+url = "https://pubmed.ncbi.nlm.nih.gov/10376614/"
+
+[[sources]]
+id = "copernicus"
+short = "COPERNICUS"
+label = "Packer et al. COPERNICUS. New England Journal of Medicine, 2001."
+url = "https://doi.org/10.1056/NEJM200105313442201"
+
+[[sources]]
+id = "baker"
+short = "Baker binding study"
+label = "Baker. Human β-adrenoceptor subtype binding. British Journal of Pharmacology, 2005."
+url = "https://doi.org/10.1038/sj.bjp.0706048"
+
+[[sources]]
+id = "toprol"
+short = "Toprol-XL label"
+label = "Toprol-XL U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=991fe00b-498b-400e-9e5b-921cb07d9b2c"
+
+[[sources]]
+id = "coreg"
+short = "Coreg label"
+label = "Coreg U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=07c619c6-4a0c-445e-94fa-664a54f68a39"
+
+[[sources]]
+id = "albuterol"
+short = "Ventolin label"
+label = "Ventolin HFA U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6dc143e7-6bab-42c8-b3e9-9d604d202e73"
+
+[[sources]]
+id = "esmolol"
+short = "Esmolol label"
+label = "Esmolol injection U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=59ba978b-a393-421c-9a67-77e690249d88"
+
+[[sources]]
+id = "landiolol"
+short = "Rapiblyk label"
+label = "Rapiblyk U.S. prescribing information."
+url = "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=27e7f20f-78a4-f1a9-e063-6394a90ae465&type=display"

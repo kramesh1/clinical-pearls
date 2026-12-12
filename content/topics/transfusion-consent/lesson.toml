@@ -1,0 +1,73 @@
+status = "published"
+title = "How to consent for a transfusion"
+specialty = "Transfusion medicine"
+tags = ["blood consent","RBC","platelets","plasma","cryoprecipitate","TACO","hemovigilance","infection"]
+minutes = 4
+evidence_checked = 2026-12-12
+goal = "Explain the component, its expected benefit today, material risks, and the choices the patient has."
+case = "A patient with heart failure is lightheaded after a GI bleed that has stopped. Hemoglobin is 6.6 g/dL. When you recommend red cells, the patient asks whether they could get an infection and what else could happen."
+question = "How would you answer in plain language and account for the patient's heart failure?"
+answer = "Name the benefit of red cells, explain the possible harms and alternatives, and discuss what may happen if the patient declines. In this case, heart failure makes fluid overload an important risk to discuss. Plan one unit with a rate appropriate to that risk, then reassess. [@consent] [@taco] [@circular]"
+application = "Try: “Red cells help your blood carry oxygen. If we wait, your symptoms may persist. Fever or hives can occur, and serious reactions or infections are rare. Because of your heart failure, we'll watch for fluid collecting in your lungs. We'll plan one unit and see how you feel afterward.” Invite questions, check understanding, and document the decision. [@consent] [@taco] [@nbcus]"
+variation_question = "What would you add if the patient needed platelets instead?"
+variation_answer = "Explain the specific bleeding benefit expected from platelets and discuss fever or allergy. Bacterial sepsis is rare but can occur even with current safeguards. Use the blood bank's information for the product you are giving. [@circular] [@fda-platelets]"
+
+[[evidence]]
+heading = "Tailor the discussion to the component"
+body = "These historical frequencies come from one U.S. hospital's reported reactions. Use the component's own indication and local data when available. Plasma was reported as a group, and the cryoprecipitate estimate came from three reports. [@circular] [@yune]"
+
+[evidence.table]
+caption = "Single-center reports per transfused component, 2019–2023 [@yune]"
+columns = ["Component","Why it is given","Reported reactions"]
+rows = [
+  ["Red cells","Improve oxygen delivery in significant anemia or blood loss.","0.35%"],
+  ["Platelets","Prevent or treat bleeding due to selected platelet deficits.","0.61%"],
+  ["Donor plasma","Replace multiple coagulation factors in selected bleeding patients.","0.13%"],
+  ["Cryoprecipitate","Replace fibrinogen in selected patients who are bleeding.","0.06%"],
+]
+
+[[evidence]]
+heading = "Put the numbers in context"
+body = "The 2023 U.S. survey estimated about 3 reactions requiring evaluation or treatment per 1,000 transfused components and about 2 life-threatening reactions per 100,000. A separate U.S. donor study estimated the chance of missing an early infection at about 1 in 4.4 million donations for HIV, 1 in 2.3 million for hepatitis B, and 1 in 6.3 million for hepatitis C in 2020–23. These use different denominators. [@nbcus] [@ttims]"
+
+[[sources]]
+id = "consent"
+short = "AABB consent guide"
+label = "AABB informed consent guide for blood transfusion, 2023."
+url = "https://www.aabb.org/docs/default-source/default-document-library/resources/informed-consent-for-blood-transfusion.pdf"
+
+[[sources]]
+id = "taco"
+short = "AABB TACO bulletin"
+label = "AABB Association Bulletin 15-02 on circulatory overload, revised March 2026."
+url = "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02.pdf"
+
+[[sources]]
+id = "circular"
+short = "AABB Circular"
+label = "Circular of Information for the Use of Human Blood and Blood Components, June 2024."
+url = "https://www.aabb.org/news-resources/resources/circular-of-information"
+
+[[sources]]
+id = "yune"
+short = "Yune and O’Brien"
+label = "Yune and O’Brien. Transfusion reaction patterns by blood component. AJCP conference abstract, 2024."
+url = "https://doi.org/10.1093/ajcp/aqae129.327"
+
+[[sources]]
+id = "nbcus"
+short = "2023 NBCUS"
+label = "Griffin et al. Supplemental findings of the 2023 National Blood Collection and Utilization Survey. Transfusion, 2025."
+url = "https://stacks.cdc.gov/view/cdc/261212/cdc_261212_DS1.pdf#page=21"
+
+[[sources]]
+id = "ttims"
+short = "TTIMS donor study"
+label = "Huseynova et al. U.S. donor incidence and residual risk, 2015–2023. Transfusion, 2025."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC13159562/"
+
+[[sources]]
+id = "fda-platelets"
+short = "FDA platelet safety"
+label = "FDA safety communication on platelet septic transfusion reactions, November 2026."
+url = "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/important-information-blood-establishments-transfusion-services-and-device-manufacturers-regarding"

@@ -1,0 +1,55 @@
+status = "published"
+title = "Red blood cell transfusion thresholds"
+specialty = "Transfusion medicine"
+tags = ["red cells","RBC","hemoglobin","anemia","MINT","acute MI","NSTEMI","restrictive transfusion"]
+minutes = 5
+evidence_checked = 2026-12-12
+goal = "Choose a hemoglobin trigger for an adult inpatient, state the goal, and decide when to reassess."
+case = "A stable adult on the ward has hemoglobin 7.6 g/dL. There is no active bleeding, ischemic symptom, or known cardiovascular disease."
+question = "Would you transfuse at 7.6 g/dL, and what would you aim for if you gave blood?"
+answer = "Defer transfusion based on this value alone. AABB recommends considering red cells below 7 g/dL for most stable hospitalized adults. If transfusion becomes appropriate in this nonbleeding patient, give one unit and then reassess. [@aabb] [@nice]"
+application = "If hemoglobin falls below 7 g/dL and you transfuse using this restrictive strategy, NICE suggests a 7–9 g/dL post-transfusion range. Reassess symptoms and repeat hemoglobin before ordering another unit. Active major hemorrhage and chronic transfusion dependence call for different protocols. [@aabb] [@nice]"
+variation_question = "What if this same patient has an acute myocardial infarction?"
+variation_answer = "The 2025 AABB acute-MI guideline conditionally favors a liberal strategy below 10 g/dL, based on low-certainty evidence. At 7.6 g/dL, consider transfusion and take ischemia, bleeding status and the risk of volume overload into account. [@aabb-mi] [@mint]"
+
+[[evidence]]
+heading = "Match the threshold to the population"
+body = "AABB's thresholds are points at which to consider transfusion. Use the clinical setting when deciding whether to give a unit. [@aabb] [@aabb-mi]"
+
+[evidence.table]
+caption = "When to consider red cell transfusion [@aabb] [@aabb-mi]"
+columns = ["Clinical setting","Hemoglobin"]
+rows = [
+  ["Most stable hospitalized adults","Below 7 g/dL"],
+  ["Cardiac surgery","May choose 7.5 g/dL"],
+  ["Orthopedic surgery or preexisting cardiovascular disease","May choose 8 g/dL"],
+  ["Hospitalized acute MI","Consider a liberal strategy below 10 g/dL. Conditional, low-certainty guidance."],
+]
+
+[[evidence]]
+heading = "Why the threshold changes in acute MI"
+body = "In MINT, 3,504 patients with acute MI and hemoglobin below 10 g/dL were randomized to a restrictive or liberal strategy. Death or recurrent MI at 30 days occurred in 16.9% versus 14.5%, respectively (risk ratio 1.15, 95% CI 0.99–1.34). The interval includes no difference and also allows clinically important harm with restriction. [@mint]"
+
+[[sources]]
+id = "aabb"
+short = "AABB 2023"
+label = "Carson et al. 2023 AABB International Guidelines. JAMA."
+url = "https://doi.org/10.1001/jama.2023.12914"
+
+[[sources]]
+id = "nice"
+short = "NICE NG24"
+label = "NICE NG24 Blood transfusion, §§1.5–1.6."
+url = "https://www.nice.org.uk/guidance/ng24/chapter/recommendations"
+
+[[sources]]
+id = "aabb-mi"
+short = "AABB acute-MI guideline"
+label = "Pagano et al. AABB acute-MI transfusion guideline. Annals of Internal Medicine, 2025."
+url = "https://pubmed.ncbi.nlm.nih.gov/40825204/"
+
+[[sources]]
+id = "mint"
+short = "MINT trial"
+label = "Carson et al. MINT. New England Journal of Medicine, 2023."
+url = "https://doi.org/10.1056/NEJMoa2307983"

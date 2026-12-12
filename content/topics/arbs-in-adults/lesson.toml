@@ -1,0 +1,101 @@
+status = "published"
+title = "Choosing an ARB by indication"
+specialty = "Cardiology and nephrology"
+tags = ["ARB","angiotensin receptor blocker","hypertension","diabetes","CKD","heart failure","myocardial infarction","losartan","irbesartan","candesartan","valsartan"]
+minutes = 4
+evidence_checked = 2026-12-12
+goal = "Match an ARB to the population studied and distinguish its hypertension dose from its disease-specific dose."
+case = "An adult with hypertension and type 2 diabetes has an eGFR of 44 mL/min/1.73 m² and a urine albumin-to-creatinine ratio of 620 mg/g. You are choosing an ARB for kidney protection."
+question = "Which agents have direct randomized evidence in established diabetic nephropathy?"
+answer = "Losartan and irbesartan both have direct trial evidence in established type 2 diabetic nephropathy. Choose an agent and titrate to a tolerated dose, with follow-up of kidney function and potassium. [@renaal] [@idnt] [@ada]"
+application = "Use the indication to choose the dose and interval. For example, valsartan is taken once daily for hypertension and twice daily for labeled heart failure or post-MI treatment. Its approximately six-hour elimination half-life is a pharmacokinetic measurement. [@diovan]"
+variation_question = "What if the decision is for symptomatic HFrEF after ACE inhibitor intolerance?"
+variation_answer = "When an ARNI is not feasible and an ARB is appropriate, candesartan has direct evidence. CHARM-Alternative found cardiovascular death or heart failure admission in 33% on candesartan and 40% on placebo over a median 33.7 months (HR 0.77, 95% CI 0.67–0.89). [@hf-guideline] [@charm]"
+
+[[evidence]]
+heading = "Match the trial to the patient"
+body = "RENAAL and IDNT studied progression of established nephropathy. CHARM-Alternative enrolled patients with symptomatic HFrEF and ACE inhibitor intolerance. VALIANT tested mortality after myocardial infarction complicated by heart failure, LV systolic dysfunction, or both. [@renaal] [@idnt] [@charm] [@valiant]"
+
+[evidence.table]
+caption = "Selected original outcomes trials [@renaal] [@idnt] [@charm] [@valiant]"
+columns = ["ARB","Population and comparison","Result"]
+rows = [
+  ["Losartan [@renaal]","1,513 adults with type 2 diabetes and nephropathy. Losartan or placebo added to background therapy.","327/751 vs 359/762 reached doubling of creatinine, kidney failure, or death over mean 3.4 years."],
+  ["Irbesartan [@idnt]","1,715 hypertensive adults with type 2 diabetes and nephropathy. Irbesartan versus amlodipine or placebo.","The same composite was 20% lower versus placebo and 23% lower versus amlodipine over mean 2.6 years."],
+  ["Candesartan [@charm]","2,028 adults with symptomatic HFrEF and ACE inhibitor intolerance. Candesartan versus placebo.","Cardiovascular death or HF admission in 334/1,013 versus 406/1,015."],
+  ["Valsartan [@valiant]","Acute MI with heart failure, LV dysfunction, or both. Valsartan versus captopril or both.","All-cause deaths 979/4,909 vs 958/4,909 with captopril over median 24.7 months. Valsartan met the noninferiority criterion."],
+]
+
+[[evidence]]
+heading = "Compare labeled prescribing information"
+body = "These are usual adult hypertension starting doses. Check the individual label for indication-specific titration and when to use a lower starting dose. [@cozaar] [@avapro] [@atacand] [@diovan]"
+
+[evidence.table]
+caption = "Selected adult ARBs and U.S. label half-lives [@cozaar] [@avapro] [@atacand] [@diovan]"
+columns = ["Agent","Usual hypertension start","Label half-life"]
+rows = [
+  ["Losartan [@cozaar]","50 mg once daily","Parent ~2 h. Active metabolite 6–9 h."],
+  ["Irbesartan [@avapro]","150 mg once daily","11–15 h"],
+  ["Candesartan [@atacand]","16 mg once daily","~9 h"],
+  ["Valsartan [@diovan]","80 or 160 mg once daily","~6 h (IV elimination estimate)"],
+]
+
+[[sources]]
+id = "renaal"
+short = "RENAAL"
+label = "Brenner et al. RENAAL. New England Journal of Medicine, 2001."
+url = "https://doi.org/10.1056/NEJMoa011161"
+
+[[sources]]
+id = "idnt"
+short = "IDNT"
+label = "Lewis et al. IDNT. New England Journal of Medicine, 2001."
+url = "https://doi.org/10.1056/NEJMoa011303"
+
+[[sources]]
+id = "charm"
+short = "CHARM-Alternative"
+label = "Granger et al. CHARM-Alternative. Lancet, 2003."
+url = "https://pubmed.ncbi.nlm.nih.gov/13678870/"
+
+[[sources]]
+id = "valiant"
+short = "VALIANT"
+label = "Pfeffer et al. VALIANT. New England Journal of Medicine, 2003."
+url = "https://doi.org/10.1056/NEJMoa032292"
+
+[[sources]]
+id = "ada"
+short = "ADA Standards"
+label = "American Diabetes Association. CKD and risk management, Standards of Care 2026."
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/"
+
+[[sources]]
+id = "hf-guideline"
+short = "AHA/ACC/HFSA guideline"
+label = "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure."
+url = "https://doi.org/10.1016/j.jacc.2021.12.012"
+
+[[sources]]
+id = "cozaar"
+short = "Cozaar label"
+label = "Cozaar U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9949448f-c3b9-44ee-94ed-c1aca8c90f39"
+
+[[sources]]
+id = "avapro"
+short = "Avapro label"
+label = "Avapro U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98"
+
+[[sources]]
+id = "atacand"
+short = "Atacand label"
+label = "Atacand U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10"
+
+[[sources]]
+id = "diovan"
+short = "Diovan label"
+label = "Diovan U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5ddba454-f3e6-43c2-a7a6-58365d297213"

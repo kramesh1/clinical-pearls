@@ -1,0 +1,67 @@
+status = "published"
+title = "IV iron in adult iron deficiency anemia"
+specialty = "Hematology"
+tags = ["iron","IDA","bariatric surgery","ferric derisomaltose","ferric carboxymaltose","hypophosphatemia"]
+minutes = 4
+evidence_checked = 2026-12-12
+goal = "Decide when to switch to IV iron and how to choose between two formulations."
+case = "A 70-kg adult with prior Roux-en-Y gastric bypass has hemoglobin 9.6 g/dL and ferritin 8 ng/mL. Oral iron causes persistent gastrointestinal symptoms, and evaluation has identified no chronic gastrointestinal bleeding source."
+question = "How would you replete iron, and what would influence your choice of formulation?"
+answer = "Switch to IV iron. Oral iron is poorly tolerated here, and the bypass can limit absorption. If it is available and a 1,000 mg course is appropriate, ferric derisomaltose offers one infusion and produced less hypophosphatemia in two head-to-head trials. [@aga] [@wolf] [@monoferric]"
+application = "Check the iron deficit and local formulary. Recheck hemoglobin and iron indices at least four weeks after infusion for routine assessment. Reassess blood loss or malabsorption if the response is inadequate. [@aga] [@consensus]"
+variation_question = "What changes if ferric carboxymaltose is the available product and another course is needed within three months?"
+variation_answer = "Its U.S. label has a boxed warning for severe or prolonged hypophosphatemia. Correct low phosphate before treatment, check phosphate before the repeat course, and counsel the patient to report new fatigue, muscle weakness or pain, or bone pain. Check phosphate before any repeat course in a patient at risk for low phosphate. [@injectafer]"
+
+[[evidence]]
+heading = "Formulation and number of visits"
+body = "The courses deliver different total amounts of iron. Select the course alongside the estimated deficit. [@monoferric] [@injectafer]"
+
+[evidence.table]
+caption = "Selected U.S.-labeled IDA regimens for adults weighing at least 50 kg [@monoferric] [@injectafer]"
+columns = ["Formulation","Example course"]
+rows = [
+  ["Ferric derisomaltose [@monoferric]","1,000 mg IV once over at least 20 minutes"],
+  ["Ferric carboxymaltose [@injectafer]","750 mg IV twice, at least seven days apart, or 15 mg/kg IV once, up to 1,000 mg"],
+]
+
+[[evidence]]
+heading = "What the phosphate trials measured"
+body = "Two randomized trials compared ferric derisomaltose 1,000 mg once with ferric carboxymaltose 750 mg twice in 245 adults who could not tolerate or had an inadequate response to oral iron. They measured a biochemical outcome. [@wolf]"
+
+[evidence.table]
+caption = "Serum phosphate below 2.0 mg/dL through day 35 [@wolf]"
+columns = ["Trial","Derisomaltose","Carboxymaltose"]
+rows = [
+  ["Trial A","7.9%","75.0%"],
+  ["Trial B","8.1%","73.7%"],
+]
+
+[[sources]]
+id = "aga"
+short = "AGA guidance"
+label = "DeLoughery et al. AGA Clinical Practice Update, 2024."
+url = "https://gastro.org/clinical-guidance/management-of-iron-deficiency-anemia/"
+
+[[sources]]
+id = "wolf"
+short = "Wolf et al."
+label = "Wolf et al. Two randomized phosphate trials. JAMA, 2020."
+url = "https://doi.org/10.1001/jama.2019.22450"
+
+[[sources]]
+id = "monoferric"
+short = "Monoferric label"
+label = "Monoferric U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=55859d2d-0456-4fa9-b41f-f535accc97db"
+
+[[sources]]
+id = "injectafer"
+short = "Injectafer label"
+label = "Injectafer U.S. prescribing information, revised August 2026."
+url = "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=517b4a19-45b3-4286-9f6a-ced4e10447de&type=display"
+
+[[sources]]
+id = "consensus"
+short = "2025 consensus"
+label = "Evidence and expert consensus on iron deficiency and IDA. Lancet Haematology, 2025."
+url = "https://pubmed.ncbi.nlm.nih.gov/40306833/"

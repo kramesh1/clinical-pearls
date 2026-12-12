@@ -1,0 +1,67 @@
+status = "published"
+title = "Disseminated intravascular coagulation on rounds"
+specialty = "Hematology"
+tags = ["DIC","sepsis","ISTH","platelets","fibrinogen","D-dimer","cryoprecipitate","FFP","INR"]
+minutes = 5
+evidence_checked = 2026-12-12
+goal = "Recognize overt DIC from serial labs and choose blood component support when bleeding develops."
+case = "An adult in septic shock from an obstructed urinary tract has no bleeding on arrival. Eight hours later platelets are 42 × 10⁹/L, PT is seven seconds above laboratory control, D-dimer is nine times the assay upper limit, and fibrinogen has fallen from 410 to 185 mg/dL."
+question = "Do these trends support overt DIC, and what would prompt component support?"
+answer = "In this setting, the 2025 ISTH overt DIC score is 7, above the cutoff of 5. Treat septic shock and arrange urgent source control. While there is no bleeding, trend the labs and assess procedure-related risk before giving components. [@isth] [@bsh] [@sepsis]"
+application = "Follow platelet count, PT/INR, aPTT, fibrinogen and D-dimer. A falling fibrinogen can be meaningful while the value remains in range. Repeat testing with clinical deterioration and reassess after component replacement. [@isth] [@bsh]"
+variation_question = "What changes with persistent line-site bleeding, platelets 42 × 10⁹/L, INR 1.9, and fibrinogen 85 mg/dL?"
+variation_answer = "Treat the bleeding and the trigger. Consider platelets for the low count and fibrinogen replacement with cryoprecipitate for severe hypofibrinogenemia. Consider plasma for clinically significant bleeding with a broader factor deficit and prolonged clotting times. Use local component and major hemorrhage protocols where applicable, and reassess bleeding and labs after replacement. [@bsh] [@harmonized]"
+
+[[evidence]]
+heading = "Score the trend"
+body = "The 2025 ISTH score uses platelets, PT prolongation, D-dimer and fibrinogen. The aPTT helps characterize the coagulopathy. It contributes no points to this score. [@isth] [@bsh]"
+
+[evidence.table]
+caption = "Eight-hour values in this fictional case [@isth]"
+columns = ["Measure","Case result","Points"]
+rows = [
+  ["Platelets","42 × 10⁹/L","2"],
+  ["PT prolongation","7 seconds above control","2"],
+  ["D-dimer","9× assay upper limit","3"],
+  ["Fibrinogen","185 mg/dL","0"],
+]
+
+[[evidence]]
+heading = "How much can plasma move the INR?"
+body = "In one hospital audit of patients with a starting INR of 1.1–1.85, the median INR decrease after plasma was 0.07. In a small randomized procedure trial in nonbleeding ICU patients with INR 1.5–3.0, 54% of those receiving 12 mL/kg of plasma reached an INR below 1.5. These are laboratory responses. Bleeding and the suspected factor deficit guide the decision to give plasma. [@abdel] [@muller] [@bsh]"
+
+[[sources]]
+id = "isth"
+short = "ISTH SSC 2025"
+label = "Iba et al. Updated definition and scoring of DIC. Journal of Thrombosis and Haemostasis, 2025."
+url = "https://doi.org/10.1016/j.jtha.2025.03.038"
+
+[[sources]]
+id = "bsh"
+short = "BSH DIC guideline"
+label = "British Society for Haematology guideline on DIC diagnosis and management."
+url = "https://b-s-h.org.uk/guidelines/guidelines/guidelines-for-the-diagnosis-and-management-of-disseminated-intravascular-coagulation"
+
+[[sources]]
+id = "sepsis"
+short = "Surviving Sepsis Campaign"
+label = "Surviving Sepsis Campaign adult guidance, 2026."
+url = "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+
+[[sources]]
+id = "harmonized"
+short = "ISTH management guidance"
+label = "Wada et al. Harmonized DIC guidance. Journal of Thrombosis and Haemostasis, 2013."
+url = "https://doi.org/10.1111/jth.12155"
+
+[[sources]]
+id = "abdel"
+short = "Abdel-Wahab et al."
+label = "Abdel-Wahab et al. Plasma and mildly abnormal coagulation. Transfusion, 2006."
+url = "https://pubmed.ncbi.nlm.nih.gov/16934060/"
+
+[[sources]]
+id = "muller"
+short = "Müller et al."
+label = "Müller et al. Plasma before ICU procedures. Transfusion, 2015."
+url = "https://pubmed.ncbi.nlm.nih.gov/24912653/"

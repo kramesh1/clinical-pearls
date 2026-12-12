@@ -1,0 +1,69 @@
+status = "published"
+title = "How long to give venetoclax in cycle 1 of AML"
+specialty = "Hematology and oncology"
+tags = ["AML","CMML","acute myeloid leukemia","monocytic","azacitidine","venetoclax","7+3","VIALE-A","OPTI-AML"]
+minutes = 5
+evidence_checked = 2026-12-12
+goal = "Distinguish the initial venetoclax schedule from later adjustments for cytopenias after remission."
+case = "An older adult ineligible for conventional induction has newly diagnosed AML with monocytic differentiation. Older blood counts show persistent monocytosis, raising the possibility of antecedent chronic myelomonocytic leukemia (CMML). The team is considering azacitidine plus venetoclax."
+question = "Does suspected antecedent CMML justify a planned 14-day venetoclax course in cycle 1?"
+answer = "Suspected antecedent CMML alone does not establish a shorter schedule. If azacitidine–venetoclax is appropriate, use the intended course of up to 28 days in cycle 1 when feasible. OPTI-AML did not establish noninferiority for a planned 14-day course in the first two cycles. [@ash] [@venclexta] [@opti] [@onida]"
+application = "Review old counts, marrow findings, molecular data and prior hypomethylating-agent exposure. Plan early marrow and count assessment with the leukemia team, and reassess sooner for toxicity. Check tumor lysis prevention and drug interactions, especially with azole antifungals, against the current label and treatment order set. [@who] [@onida] [@venclexta]"
+variation_question = "What if the marrow shows remission but severe cytopenias persist?"
+variation_answer = "The U.S. label recommends delaying the next cycle for a first qualifying grade 4 cytopenia lasting at least seven days after remission. Resume after recovery. For subsequent qualifying episodes, shorten venetoclax by seven days per cycle, such as from 28 to 21 days. [@venclexta]"
+
+[[evidence]]
+heading = "Why add venetoclax?"
+body = "VIALE-A studied 431 previously untreated adults ineligible for intensive induction. Azacitidine–venetoclax improved median survival compared with azacitidine–placebo at median follow-up of 20.5 months. The excess febrile neutropenia is part of the treatment tradeoff. [@viale]"
+
+[evidence.table]
+caption = "VIALE-A efficacy and a key adverse event [@viale]"
+columns = ["Outcome","Azacitidine + venetoclax","Azacitidine + placebo"]
+rows = [
+  ["Median overall survival","14.7 months","9.6 months"],
+  ["Grade ≥3 febrile neutropenia","42%","19%"],
+]
+
+[[evidence]]
+heading = "What did the shorter schedule test?"
+body = "OPTI-AML randomized adults aged 60 or older. Of 169 treated patients, complete remission within two cycles was 43.0% with 14 days and 49.4% with 28 days. The 90% CI for the 28-minus-14-day difference was −6.1 to 19.0 percentage points. Its upper bound exceeded the 10-point noninferiority margin. [@opti]"
+
+[[evidence]]
+heading = "Where does antecedent CMML fit?"
+body = "Review whether the earlier blood and marrow findings actually support CMML and count promonocytes as blast equivalents in the appropriate classification context. A 23-patient retrospective study of CMML-derived AML treated with a hypomethylating drug and venetoclax had no schedule comparator. [@who] [@onida]"
+
+[[sources]]
+id = "viale"
+short = "VIALE-A"
+label = "DiNardo et al. VIALE-A. New England Journal of Medicine, 2020."
+url = "https://doi.org/10.1056/NEJMoa2012971"
+
+[[sources]]
+id = "opti"
+short = "OPTI-AML"
+label = "Borate et al. OPTI-AML. Blood, 2026."
+url = "https://doi.org/10.1182/blood.2026034611"
+
+[[sources]]
+id = "ash"
+short = "ASH AML guideline"
+label = "ASH guidelines for newly diagnosed AML in older adults, 2026."
+url = "https://doi.org/10.1182/bloodadvances.2025017934"
+
+[[sources]]
+id = "venclexta"
+short = "Venclexta label"
+label = "Venclexta U.S. prescribing information."
+url = "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018"
+
+[[sources]]
+id = "who"
+short = "WHO classification"
+label = "Khoury et al. WHO 5th edition, myeloid and histiocytic/dendritic neoplasms, 2022."
+url = "https://www.nature.com/articles/s41375-022-01613-1"
+
+[[sources]]
+id = "onida"
+short = "CMML-derived AML cohort"
+label = "Onida et al. HMA plus venetoclax in CMML-derived AML. European Journal of Haematology, 2026."
+url = "https://doi.org/10.1111/ejh.70356"
